@@ -1,0 +1,5 @@
+langchain
+pinecone
+openai
+tiktoken
+nest_asyncio 
